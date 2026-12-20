@@ -1,7 +1,7 @@
 Parcl Co. Limited — AI Buyer Segmentation & Investment Intelligence
 An end-to-end machine learning segmentation and interactive BI dashboard analyzing 2,000 real estate buyers, 7,305 completed property sales ($2.52B), and 2,695 available units ($923.0M) across 20 towers (Jan 2024 – Dec 2025) for the Unified Mentor × Parcl Co. Limited capstone project.
 > **Live Interactive Dashboard:** [Launch Parcl BI on Streamlit Cloud](https://parclbuyersegmentation-egfujyavocmkyluzdepyqv.streamlit.app/)
-> **GitHub Repository:** [github.com/shravanihibare56-dot/parcl-buyer-segmentation](https://github.com/shravanihibare56-dot/parcl-buyer-segmentation)
+> **GitHub Repository:** [github.com/shravanihibare56-dot/parcl-buyer-segmentation](https://share.google/Utn8De7x8FKzS5ZvL)
 ---
 Project Snapshot (STAR Summary)
 Situation: Parcl Co. Limited sells residential apartments and commercial offices across domestic and international markets without data-driven buyer segmentation, leading to generic recommendations, undifferentiated outreach, and missed retention opportunities.
